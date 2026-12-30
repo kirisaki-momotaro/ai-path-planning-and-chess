@@ -1,4 +1,4 @@
-# AI Labs — Vehicle Path Planning and TUC Chess
+# AI Search — Planning Routes and Playing Chess
 
 **Technical University of Crete (TUC) · Spring 2022**<br>
 ΠΛΗ 311 · Artificial Intelligence · Two group lab assignments
